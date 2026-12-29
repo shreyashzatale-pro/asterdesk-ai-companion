@@ -159,7 +159,6 @@ See [validation results](docs/VALIDATION.md), [privacy and limitations](docs/PRI
 
 AsterDesk's original source code and documentation are released under the [MIT License](LICENSE). The project's original artwork is offered under the same terms only to the extent that the project contributors own or control applicable rights. Third-party software, SDKs, services and model downloads are governed by their own terms. See [licensing notes](docs/LICENSING.md) and [publication guide](docs/PUBLISH.md).
 
+## Complete downloadable source preview
 
-## Complete source archive
-
-[Download the original 5.4 source preview with all character and Android image assets](https://github.com/shreyashzatale-pro/asterdesk-ai-companion/releases/download/v5.4.0-source-preview/AsterDesk-GitHub-5.4-Source.zip). Until every binary resource is imported into the main branch, use the release archive to build. The CI configuration is available in the archive, too.
+[Download the original 5.4 source ZIP](https://github.com/shreyashzatale-pro/asterdesk-ai-companion/releases/download/v5.4.0-source-preview/AsterDesk-GitHub-5.4-Source.zip). Includes all assets and the optional CI configuration (not enabled in this repository).
