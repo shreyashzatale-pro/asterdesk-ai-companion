@@ -1,0 +1,6 @@
+*.png binary
+*.webp binary
+*.swift text eol=lf
+*.py text eol=lf
+*.command text eol=lf
+*.sh text eol=lf

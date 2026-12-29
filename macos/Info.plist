@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>AsterDesk Companion</string>
+	<key>CFBundleExecutable</key>
+	<string>AsterDesk</string>
+	<key>CFBundleIconFile</key>
+	<string>Aster.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.shreyash.asterdesk</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>AsterDesk</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>5.4</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>com.shreyash.asterdesk.control</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>asterdesk</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>54</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>AsterDesk listens only when you start Dictate or a temporary hands-free conversation.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Aster recognizes your speech on this Mac when supported; no microphone data is sent to a cloud recognizer.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>AsterDesk uses the camera only after you start an optional local face-cue session. One optional still can be saved only when requested. No video is recorded or uploaded.</string>
+</dict>
+</plist>

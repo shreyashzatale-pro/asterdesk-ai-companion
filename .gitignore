@@ -1,0 +1,42 @@
+# Local build outputs
+.DS_Store
+*.app/
+*.apk
+*.aab
+*.dmg
+*.o
+*.xcarchive/
+.build/
+build/
+dist/
+SetupBackups/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.log
+# Credentials, device pairing and private history
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+**/server.crt
+**/server.key
+**/token
+**/generation
+**/Events/
+.asterdesk-mobile-signing/
+# Local model weights and downloaded voices
+*.onnx
+*.safetensors
+*.gguf
+*.bin
+*.partial
+**/model/
+**/models/
+.cache/
