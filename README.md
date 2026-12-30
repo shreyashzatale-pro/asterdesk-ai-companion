@@ -1,5 +1,9 @@
 # AsterDesk AI Companion
 
+![AsterDesk AI Companion — project cover](portfolio-cover.svg)
+
+[Developer portfolio](https://github.com/shreyashzatale-pro) · [All projects](https://github.com/shreyashzatale-pro?tab=repositories)
+
 **Version 5.4 · Native macOS desktop companion + Android continuity prototype**
 
 AsterDesk is an original, independently implemented animated assistant for Apple Silicon Macs. It combines illustrated characters, optional local AI, speech, local screen context, and a paired Android companion. This repository is the consolidated source tree: the previous patch installers are already integrated.
